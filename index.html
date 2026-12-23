@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI Engineering Lab · The library</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><strong><i class="mark">◫</i> AI Engineering Lab</strong><button id="contents">Lesson index</button><button id="light" aria-label="Toggle lamp" title="Toggle lamp">☼</button></header>
+<div id="room">
+<div class="window"><canvas id="hills" width="600" height="1000"></canvas></div>
+<div class="sunlight"></div>
+<div class="case">
+<div class="top"></div>
+<div class="vase"><canvas id="plant" width="500" height="400"></canvas></div>
+<div class="clock"><i></i><b></b></div>
+<div id="volumes" class="shelf"></div>
+<div class="shelf lower"><div id="titles"></div><div class="stack"><i></i><i></i><i></i></div><button id="print" title="Open lesson index" aria-label="Open lesson index"><canvas id="poster" width="360" height="460"></canvas></button></div>
+<div class="drawers"></div></div>
+<button id="lamp" aria-label="Switch pendant lamp"><i></i><b></b></button>
+<section id="intro"><div id="kicker"></div><h1 id="title"></h1><p id="description"></p><button id="resume"></button></section>
+</div>
+<footer><div><span id="progressLabel"></span><div class="bar"><i id="progressBar"></i></div></div><button id="zoom">Zoom in</button><button id="all">All volumes</button></footer>
+<dialog id="reader"><div class="tools"><button id="back">Close book</button><button id="list">Lesson index</button><button id="study">Study & notes</button></div>
+<div id="spread"><aside><h2>Lesson index</h2><input id="search" placeholder="Find a lesson" aria-label="Search lessons"><nav id="roadmap"></nav><a target="_blank" rel="noopener" href="https://youtu.be/8XGcjk6BHqQ?t=679">Original roadmap video</a></aside>
+<main><div id="lesson"></div><div class="footerControls"><button id="prev">Previous</button><button id="complete"></button><button id="next">Next</button></div></main>
+<section class="coach"><div id="coach"></div><h2>My notes</h2><textarea id="notes" rows="4" placeholder="What did you learn?"></textarea><small id="saved"></small><h2>Ask ChatGPT</h2><textarea id="question" rows="2" placeholder="Write a question about this lesson"></textarea><button id="copy">Copy question</button> <a href="https://chatgpt.com/" target="_blank" rel="noopener">Open ChatGPT</a><div id="feedback" role="status"></div></section></div></dialog>
+<script src="data.js"></script><script src="app.js"></script><script src="room.js"></script></body></html>
